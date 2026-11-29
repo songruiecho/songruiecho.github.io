@@ -299,27 +299,80 @@ body.lang-zh .about-copy[data-lang="zh"] {
 
 .timeline-list {
     display: grid;
-    gap: 0.75rem;
+    gap: 0;
 }
 
 .timeline-list article {
     display: grid;
-    grid-template-columns: 7.5rem minmax(0, 1fr);
-    gap: 1rem;
-    padding: 1rem;
-    border-left: 4px solid #ffc35c;
-    border-radius: 0 8px 8px 0;
-    background: #f8fbff;
+    grid-template-columns: 8.5rem minmax(0, 1fr);
+    gap: 1.4rem;
+    align-items: start;
+    padding: 0.8rem 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
 
     time {
-        color: #194c82;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        justify-self: start;
+        min-height: 1.8rem;
+        padding: 0.28rem 0.65rem;
+        border-radius: 6px;
+        background: #eef1fb;
+        color: #244397;
+        font-size: 0.82rem;
         font-weight: 800;
         white-space: nowrap;
     }
 
     p {
         margin: 0;
+        color: #303746;
+        font-size: 0.95rem;
+        line-height: 1.5;
     }
+}
+
+.timeline-list article + article {
+    border-top: 1px solid #e4e7ee;
+}
+
+#news.home-section {
+    padding: clamp(1.75rem, 3.5vw, 3rem) clamp(1.25rem, 3vw, 2.5rem);
+    border: 0;
+    background: #fff;
+    box-shadow: none;
+}
+
+#news .section-heading {
+    position: relative;
+    display: block;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.1rem;
+}
+
+#news .section-heading::after {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 3.5rem;
+    height: 3px;
+    border-radius: 3px;
+    background: #3156b8;
+    content: "";
+}
+
+#news .section-heading .section-kicker {
+    display: none;
+}
+
+#news .section-heading h2 {
+    margin: 0;
+    color: #202431;
+    font-size: clamp(1.8rem, 3vw, 2.35rem);
+    line-height: 1.2;
 }
 
 .education-grid,
@@ -712,6 +765,12 @@ body.lang-zh .about-copy[data-lang="zh"] {
     .project-grid,
     .timeline-list article {
         grid-template-columns: 1fr;
+        gap: 0.4rem;
+    }
+
+    #news.home-section {
+        padding-right: 1rem;
+        padding-left: 1rem;
     }
 
     .profile_box {
