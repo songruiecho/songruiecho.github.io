@@ -289,6 +289,47 @@ body.lang-zh .about-copy[data-lang="zh"] {
     }
 }
 
+#about-me.home-section {
+    padding: clamp(1.75rem, 3.5vw, 3rem) clamp(1.25rem, 3vw, 2.5rem);
+    border: 0;
+    background: #fff;
+    box-shadow: none;
+
+    > div {
+        position: relative;
+        margin-bottom: 1.35rem;
+        padding-bottom: 1.1rem;
+
+        &::after {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 3.5rem;
+            height: 3px;
+            border-radius: 3px;
+            background: #3156b8;
+            content: "";
+        }
+    }
+
+    .section-kicker {
+        display: none;
+    }
+
+    h2 {
+        margin: 0;
+        color: #202431;
+        font-size: clamp(1.8rem, 3vw, 2.35rem);
+        line-height: 1.2;
+    }
+
+    .about-copy {
+        color: #303746;
+        font-size: 1rem;
+        line-height: 1.65;
+    }
+}
+
 .section-heading {
     display: flex;
     align-items: end;
@@ -375,14 +416,12 @@ body.lang-zh .about-copy[data-lang="zh"] {
     line-height: 1.2;
 }
 
-.education-grid,
 .project-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 1rem;
 }
 
-.education-grid article,
 .project-grid article {
     min-height: 100%;
     padding: 1.1rem;
@@ -407,16 +446,103 @@ body.lang-zh .about-copy[data-lang="zh"] {
     }
 }
 
+#education.home-section {
+    padding: clamp(1.75rem, 3.5vw, 3rem) clamp(1.25rem, 3vw, 2.5rem);
+    border: 0;
+    background: #fff;
+    box-shadow: none;
+}
+
+#education .section-heading {
+    position: relative;
+    display: block;
+    margin-bottom: 0.75rem;
+    padding-bottom: 1.1rem;
+
+    &::after {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 3.5rem;
+        height: 3px;
+        border-radius: 3px;
+        background: #3156b8;
+        content: "";
+    }
+
+    .section-kicker {
+        display: none;
+    }
+
+    h2 {
+        margin: 0;
+        color: #202431;
+        font-size: clamp(1.8rem, 3vw, 2.35rem);
+        line-height: 1.2;
+    }
+}
+
+.education-grid {
+    display: grid;
+    gap: 0;
+}
+
+.education-grid article {
+    display: grid;
+    grid-template-columns: minmax(10.5rem, 13.5rem) minmax(0, 1fr);
+    column-gap: 1.5rem;
+    row-gap: 0.18rem;
+    align-items: start;
+    padding: 0.8rem 0;
+
+    > span:first-child {
+        grid-column: 1;
+        grid-row: 1 / span 3;
+        justify-self: start;
+        min-width: 7.5rem;
+        padding: 0.28rem 0.65rem;
+        border-radius: 6px;
+        background: #eef1fb;
+        color: #244397;
+        font-size: 0.82rem;
+        font-weight: 800;
+        line-height: 1.25;
+        text-align: center;
+    }
+
+    h3,
+    p {
+        grid-column: 2;
+        margin: 0;
+    }
+
+    h3 {
+        color: #171b26;
+        font-size: 1.05rem;
+        line-height: 1.38;
+    }
+
+    p {
+        color: #515766;
+        font-size: 0.9rem;
+        line-height: 1.48;
+    }
+}
+
+.education-grid article + article {
+    border-top: 1px solid #e4e7ee;
+}
+
 .mentor-honor {
     display: inline-block;
     margin: 0 0.25rem;
-    padding: 0.14rem 0.45rem;
-    border-radius: 999px;
-    background: #fff3d8;
-    color: #7a4200;
-    font-size: 0.86rem;
-    font-weight: 800;
-    line-height: 1.55;
+    padding: 0.1rem 0.35rem;
+    border-radius: 4px;
+    background: #f0f2f8;
+    color: #4b5870;
+    font-size: 0.78rem;
+    font-weight: 700;
+    line-height: 1.45;
 }
 
 .publication-groups {
@@ -761,13 +887,26 @@ body.lang-zh .about-copy[data-lang="zh"] {
 }
 
 @media (max-width: 925px) {
-    .education-grid,
     .project-grid,
     .timeline-list article {
         grid-template-columns: 1fr;
         gap: 0.4rem;
     }
 
+    .education-grid article {
+        grid-template-columns: 1fr;
+        gap: 0.35rem;
+    }
+
+    .education-grid article > span:first-child,
+    .education-grid article h3,
+    .education-grid article p {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    #about-me.home-section,
+    #education.home-section,
     #news.home-section {
         padding-right: 1rem;
         padding-left: 1rem;

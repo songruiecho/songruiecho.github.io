@@ -33,7 +33,7 @@ redirect_from:
   </p>
 </section>
 
-<section class="home-section">
+<section class="home-section" id="education">
   <div class="section-heading">
     <p class="section-kicker">
       <span data-lang="en">Academic Path</span>
