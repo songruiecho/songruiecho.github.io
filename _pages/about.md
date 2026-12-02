@@ -111,6 +111,11 @@ redirect_from:
   </div>
   <div class="timeline-list expandable-items" data-expand-list data-step="2">
     <article>
+      <time>2026-12-02</time>
+      <p data-lang="en">Three papers have been accepted by <em>AAAI 2027</em>.</p>
+      <p data-lang="zh">三篇论文被 <em>AAAI 2027</em> 接收。</p>
+    </article>
+    <article>
       <time>2026-09-23</time>
       <p data-lang="en">Our paper <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=zh-CN&amp;user=sNqQk8kAAAAJ&amp;sortby=pubdate&amp;citation_for_view=sNqQk8kAAAAJ:YFjsv_pBGBYC">"Automatic Prompt Debiasing via Contrastive Reflection for Fairness Enhancement in Large Language Models"</a> has been accepted by <em>Artificial Intelligence</em>, CCF A.</p>
       <p data-lang="zh">论文 <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=zh-CN&amp;user=sNqQk8kAAAAJ&amp;sortby=pubdate&amp;citation_for_view=sNqQk8kAAAAJ:YFjsv_pBGBYC">"Automatic Prompt Debiasing via Contrastive Reflection for Fairness Enhancement in Large Language Models"</a> 已被 <em>Artificial Intelligence</em> 接收，CCF A。</p>
