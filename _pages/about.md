@@ -179,9 +179,14 @@ redirect_from:
       <div class="publication-group__heading">
         <span class="publication-group__index">01</span>
         <h3><span data-lang="en">AI for Humanity: Culture</span><span data-lang="zh">人文智能：文化</span></h3>
-        <span class="publication-group__count">3</span>
+        <span class="publication-group__count">4</span>
       </div>
       <div class="publication-list">
+        <article class="publication-item publication-item--featured">
+          <div class="publication-meta"><span>AAAI 2027</span><span>CCF A</span></div>
+          <h3>AncientRAGBench: Evaluating Evidence-Seeking RAG for Ancient Chinese Characters</h3>
+          <p class="publication-authorship">Dongran Xu, MaXingwei, Xuanyou Li, <mark>Rui Song</mark>, and Lida Shi</p>
+        </article>
         <article class="publication-item publication-item--featured">
           <div class="publication-meta"><span>ACL 2026 Findings</span><span>CCF A</span></div>
           <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=zh-CN&amp;user=sNqQk8kAAAAJ&amp;sortby=pubdate&amp;citation_for_view=sNqQk8kAAAAJ:M3NEmzRMIkIC">ACSE: An Ancient Character Semantic-Aware Embedding for Large Language Models</a></h3>
@@ -220,8 +225,10 @@ redirect_from:
     </section>
 
     <section class="publication-group">
-      <div class="publication-group__heading"><span class="publication-group__index">03</span><h3><span data-lang="en">In-Context Learning</span><span data-lang="zh">上下文学习</span></h3><span class="publication-group__count">5</span></div>
+      <div class="publication-group__heading"><span class="publication-group__index">03</span><h3><span data-lang="en">In-Context Learning</span><span data-lang="zh">上下文学习</span></h3><span class="publication-group__count">7</span></div>
       <div class="publication-list">
+        <article class="publication-item publication-item--featured"><div class="publication-meta"><span>AAAI 2027</span><span>CCF A</span></div><h3>Adaptive Contextual Calibration for Demonstration Shortcuts in In-Context Learning</h3><p class="publication-authorship">Ruixuan Sun, Fausto Giunchiglia, and <mark>Rui Song</mark></p></article>
+        <article class="publication-item publication-item--featured"><div class="publication-meta"><span>AAAI 2027</span><span>CCF A</span></div><h3>LEAP: Label-Efficient Evidence-Augmented Prompting for Annotation-Scarce Large-Label-Space In-Context Learning</h3><p class="publication-authorship">Ruixuan Sun, Fausto Giunchiglia, Yingji Li, <mark>Rui Song</mark>, and Hao Xu</p></article>
         <article class="publication-item publication-item--featured"><div class="publication-meta"><span>Information Fusion 2027</span><span>中科院一区 Top</span><span>CCF B</span></div><h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=zh-CN&amp;user=sNqQk8kAAAAJ&amp;sortby=pubdate&amp;citation_for_view=sNqQk8kAAAAJ:hMod-77fHWUC">Bottom-Up Competition Based on Label Hierarchy Trees for In-Context Learning with Large Label Space</a></h3><p class="publication-authorship">Mingzhu Wei, <mark>Rui Song</mark>, and Rui Mao</p></article>
         <article class="publication-item publication-item--featured"><div class="publication-meta"><span>ACL 2026 Findings</span><span>CCF A</span></div><h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=zh-CN&amp;user=sNqQk8kAAAAJ&amp;sortby=pubdate&amp;citation_for_view=sNqQk8kAAAAJ:blknAaTinKkC">From Fake to Real: Mitigating Out-of-Distribution Bias in In-Context Learning via Feedback Supervision from Large Language Models</a></h3><p class="publication-authorship"><mark>Rui Song</mark>, Yingji Li, Jian Li, Fausto Giunchiglia, and Hao Xu</p></article>
         <article class="publication-item"><div class="publication-meta"><span>ACL 2026 Main</span><span>Oral</span><span>CCF A</span></div><h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=zh-CN&amp;user=sNqQk8kAAAAJ&amp;sortby=pubdate&amp;citation_for_view=sNqQk8kAAAAJ:maZDTaKrznsC">Toward Robust In-Context Learning: Leveraging Out-of-Distribution Proxies for Target Inaccessible Demonstration Retrieval</a></h3><p class="publication-authorship">Hao Xu, Rite Bo, Fausto Giunchiglia, Yingji Li, and <mark>Rui Song*</mark></p></article>
