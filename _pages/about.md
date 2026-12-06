@@ -22,14 +22,21 @@ redirect_from:
   <p class="about-copy" data-lang="en">
     I am currently a postdoctoral fellow at the
     <a href="https://ccst.jlu.edu.cn/">College of Computer Science and Technology</a>,
-    <a href="https://www.jlu.edu.cn/">Jilin University</a>. My recent work asks how
-    language models can generalize beyond brittle shortcuts, learn from better
-    demonstrations, and serve humanities research on ancient Chinese scripts.
+    <a href="https://www.jlu.edu.cn/">Jilin University</a>. My research lies at the
+    intersection of natural language processing and trustworthy artificial intelligence,
+    with a particular focus on robust in-context learning, shortcut learning, bias
+    mitigation, and AI-empowered ancient Chinese script research. My recent work explores
+    how language models can generalize beyond brittle shortcuts, learn from more reliable
+    demonstrations, and remain fair across diverse data and application settings. I also
+    work on language technologies that connect modern AI methods with the study of ancient
+    Chinese characters, aiming to support reliable and interpretable interdisciplinary research.
   </p>
   <p class="about-copy" data-lang="zh">
     我目前为<a href="https://www.jlu.edu.cn/">吉林大学</a>
-    <a href="https://ccst.jlu.edu.cn/">计算机科学与技术学院</a>博士后。
-    近期研究关注语言模型如何摆脱脆弱捷径、从更优示例中学习，并服务于古文字等人文研究场景。
+    <a href="https://ccst.jlu.edu.cn/">计算机科学与技术学院</a>博士后。我的研究主要位于自然语言处理与
+    可信人工智能的交叉领域，重点关注鲁棒上下文学习、捷径学习、偏见缓解以及人工智能赋能的古文字研究。
+    近期工作探索语言模型如何摆脱脆弱捷径、从更可靠的示例中学习，并在不同数据与应用场景中保持公平性。
+    同时，我也致力于将现代人工智能方法与古文字研究相结合，为可靠、可解释的跨学科研究提供技术支持。
   </p>
 </section>
 
