@@ -118,6 +118,11 @@ redirect_from:
   </div>
   <div class="timeline-list expandable-items" data-expand-list data-step="2">
     <article>
+      <time>2026-12-17</time>
+      <p data-lang="en">I will serve as an Area Chair (AC) for <em>ACM Multimedia (ACM MM)</em>.</p>
+      <p data-lang="zh">我将担任 <em>ACM Multimedia（ACM MM）</em> 的领域主席（Area Chair，AC）。</p>
+    </article>
+    <article>
       <time>2026-12-02</time>
       <p data-lang="en">Three papers have been accepted by <em>AAAI 2027</em>.</p>
       <p data-lang="zh">三篇论文被 <em>AAAI 2027</em> 接收。</p>
@@ -234,8 +239,8 @@ redirect_from:
     <section class="publication-group">
       <div class="publication-group__heading"><span class="publication-group__index">03</span><h3><span data-lang="en">In-Context Learning</span><span data-lang="zh">上下文学习</span></h3><span class="publication-group__count">7</span></div>
       <div class="publication-list">
-        <article class="publication-item publication-item--featured"><div class="publication-meta"><span>AAAI 2027</span></div><h3>Adaptive Contextual Calibration for Demonstration Shortcuts in In-Context Learning</h3><p class="publication-authorship">Ruixuan Sun, Fausto Giunchiglia, and <mark>Rui Song</mark></p></article>
-        <article class="publication-item publication-item--featured"><div class="publication-meta"><span>AAAI 2027</span></div><h3>LEAP: Label-Efficient Evidence-Augmented Prompting for Annotation-Scarce Large-Label-Space In-Context Learning</h3><p class="publication-authorship">Ruixuan Sun, Fausto Giunchiglia, Yingji Li, <mark>Rui Song</mark>, and Hao Xu</p></article>
+        <article class="publication-item publication-item--featured"><div class="publication-meta"><span>AAAI 2027</span></div><h3>Adaptive Contextual Calibration for Demonstration Shortcuts in In-Context Learning</h3><p class="publication-authorship">Ruixuan Sun, Fausto Giunchiglia, and <mark>Rui Song*</mark></p></article>
+        <article class="publication-item publication-item--featured"><div class="publication-meta"><span>AAAI 2027</span></div><h3>LEAP: Label-Efficient Evidence-Augmented Prompting for Annotation-Scarce Large-Label-Space In-Context Learning</h3><p class="publication-authorship">Ruixuan Sun, Fausto Giunchiglia, Yingji Li, <mark>Rui Song*</mark>, and Hao Xu*</p></article>
         <article class="publication-item publication-item--featured"><div class="publication-meta"><span>Information Fusion 2027</span></div><h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=zh-CN&amp;user=sNqQk8kAAAAJ&amp;sortby=pubdate&amp;citation_for_view=sNqQk8kAAAAJ:hMod-77fHWUC">Bottom-Up Competition Based on Label Hierarchy Trees for In-Context Learning with Large Label Space</a></h3><p class="publication-authorship">Mingzhu Wei, <mark>Rui Song</mark>, and Rui Mao</p></article>
         <article class="publication-item publication-item--featured"><div class="publication-meta"><span>ACL 2026 Findings</span></div><h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=zh-CN&amp;user=sNqQk8kAAAAJ&amp;sortby=pubdate&amp;citation_for_view=sNqQk8kAAAAJ:blknAaTinKkC">From Fake to Real: Mitigating Out-of-Distribution Bias in In-Context Learning via Feedback Supervision from Large Language Models</a></h3><p class="publication-authorship"><mark>Rui Song</mark>, Yingji Li, Jian Li, Fausto Giunchiglia, and Hao Xu</p></article>
         <article class="publication-item"><div class="publication-meta"><span>ACL 2026 Main</span><span>Oral</span></div><h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=zh-CN&amp;user=sNqQk8kAAAAJ&amp;sortby=pubdate&amp;citation_for_view=sNqQk8kAAAAJ:maZDTaKrznsC">Toward Robust In-Context Learning: Leveraging Out-of-Distribution Proxies for Target Inaccessible Demonstration Retrieval</a></h3><p class="publication-authorship">Hao Xu, Rite Bo, Fausto Giunchiglia, Yingji Li, and <mark>Rui Song*</mark></p></article>
